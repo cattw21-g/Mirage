@@ -3,7 +3,8 @@ build/
 build-*/
 *.geode
 
-# IDE / editor
+# Tooling / IDE / editor
+.serena/
 .vscode/
 .idea/
 .cache/
