@@ -1,0 +1,121 @@
+{
+	"geode": "5.7.1",
+	"gd": {
+		"win": "2.2081"
+	},
+	"version": "v1.0.0",
+	"id": "cat.mirage",
+	"name": "Mirage",
+	"developer": "cat",
+	"description": "Record and replay your inputs, with a grind that plays like a real person.",
+	"tags": ["gameplay", "utility"],
+	"settings": {
+		"tps": {
+			"name": "Macro TPS",
+			"description": "Steps per second the macro records and replays at. Leave at 240 unless you record at a different physics rate.",
+			"type": "int",
+			"default": 240,
+			"min": 60,
+			"max": 1000
+		},
+		"pause-button": {
+			"name": "Button in pause menu",
+			"description": "Shows the Mirage button in the pause menu.",
+			"type": "bool",
+			"default": true
+		},
+		"grind-title": {
+			"name": "Human Grind",
+			"type": "title"
+		},
+		"grind": {
+			"name": "Human Grind",
+			"description": "Plays a saved macro out like a real grind instead of beating the level first try: it learns the level over many attempts, walls on the hard parts, and eventually completes. Turn off for a normal single playthrough.",
+			"type": "bool",
+			"default": false
+		},
+		"grind-hard-parts": {
+			"name": "Hard Parts (%)",
+			"description": "Comma-separated percentages of the parts you find hard, e.g. '0,34,71'. The grind walls on these and breezes the rest, so easy sections never become death traps. Use 0 for a hard start. Blank = a quick clear.",
+			"type": "string",
+			"default": ""
+		},
+		"grind-attempts": {
+			"name": "Target Attempts",
+			"description": "Roughly how many attempts the grind takes before the completion run. A top-tier feel is 9000+. Approximate.",
+			"type": "int",
+			"default": 2000,
+			"min": 20,
+			"max": 80000
+		},
+		"grind-extras": {
+			"name": "Human Extras",
+			"description": "Layers on the small human stuff: nerves near a new best, a cold session warm-up, fatigue, frustration when stuck, and the odd dumb death on an easy part. Off = a colder, mechanical grind.",
+			"type": "bool",
+			"default": true
+		},
+		"grind-memory": {
+			"name": "Remember Progress",
+			"description": "Keeps your learned parts and best progress per macro across sessions, with a bit of rust after a break, instead of starting every grind from scratch.",
+			"type": "bool",
+			"default": true
+		},
+		"tools-title": {
+			"name": "Tools",
+			"type": "title"
+		},
+		"noclip": {
+			"name": "Noclip",
+			"description": "The player passes through everything instead of dying.",
+			"type": "bool",
+			"default": false
+		},
+		"instant-respawn": {
+			"name": "Instant Respawn",
+			"description": "Restarts the attempt the instant you die, with no death delay.",
+			"type": "bool",
+			"default": false
+		},
+		"no-death-effect": {
+			"name": "No Death Effect",
+			"description": "Hides the explosion/shards when you die.",
+			"type": "bool",
+			"default": false
+		},
+		"keys-title": {
+			"name": "Keybinds",
+			"type": "title"
+		},
+		"key-record": {
+			"name": "Record Key",
+			"description": "Start/stop recording in a level. Use a single key (F) or a Ctrl combo (Ctrl+F). Blank = off.",
+			"type": "string",
+			"default": "Ctrl+F"
+		},
+		"key-play": {
+			"name": "Play Key",
+			"description": "Start/stop playback in a level. Single key (G) or Ctrl combo (Ctrl+G). Blank = off.",
+			"type": "string",
+			"default": "Ctrl+G"
+		},
+		"key-stop": {
+			"name": "Stop Key",
+			"description": "Stop recording or playback. Single key or Ctrl combo. Blank = off.",
+			"type": "string",
+			"default": ""
+		},
+		"key-menu": {
+			"name": "Open Menu Key",
+			"description": "Open the Mirage menu anywhere. Single key (Q) or Ctrl combo (Ctrl+Q). Blank = off.",
+			"type": "string",
+			"default": "Ctrl+Q"
+		}
+	},
+	"resources": {
+		"sprites": [
+			"resources/mirage-icon.png",
+			"resources/mirage-knob.png",
+			"resources/mirage-pill.png"
+		]
+	}
+}

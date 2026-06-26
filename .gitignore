@@ -1,0 +1,14 @@
+# Geode / CMake build output
+build/
+build-*/
+*.geode
+
+# IDE / editor
+.vscode/
+.idea/
+.cache/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
